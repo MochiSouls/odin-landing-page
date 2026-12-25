@@ -36,3 +36,20 @@
     height: 450px;
     
 }
+
+.top-content{
+    display: flex;
+}
+
+.top-text{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 28px;
+}
+
+.hero-main{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
