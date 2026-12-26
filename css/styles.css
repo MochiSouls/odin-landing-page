@@ -31,20 +31,20 @@
     color: white;
 }
 
-.top-card{
+#top-card{
     background-color: #1F2937;
     width: 100%;
     height: 450px;
     
 }
 
-.top-content{
+#top-content{
     display: flex;
     justify-content: space-evenly;
     align-items: center;
 }
 
-.top-text{
+#top-text{
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
@@ -92,4 +92,74 @@
 
 .button-wrapper{
     margin-left: 145px;
+}
+
+#information-section{
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    padding: 24px;  
+    margin-bottom: 40px;
+}
+
+#information-header{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+
+.boxes-wrapper, .boxes-texts{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.boxes-wrapper{
+    gap: 16px;
+}
+
+.boxes-texts{
+    gap: 32px;
+}
+
+.boxes-texts p{
+    width: 180px;
+    text-align: center;
+}
+
+.little-box{
+    border: 4px solid #3882F6;
+    border-radius: 12px;
+    width: 200px;
+    height: 200px;
+}
+
+#quote-section{
+    background-color: #E5E7EB;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+
+#quote-section blockquote{
+    font-size: 36px;
+    color: #1F2937;
+    font-Weight: 300;
+    font-style: italic;
+}
+
+#cited-quote{
+    font-weight: 900;
+    font-style: bold;
+    font-size: 24px;
+    justify-self: flex-end;
+    margin-top: 20px;
 }
