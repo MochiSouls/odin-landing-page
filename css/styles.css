@@ -88,10 +88,7 @@
     border-radius: 12px;
     padding: 10px 30px;
     color: white;
-}
-
-.button-wrapper{
-    margin-left: 145px;
+    max-width: 120px;
 }
 
 #information-section{
