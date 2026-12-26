@@ -17,7 +17,8 @@
 
 #logo{
     font-size: 24px;
-    margin-right: 200px;
+    margin-right: 350px;
+    font-weight: 900;
 }
 .links-list{
     display: flex;
@@ -39,17 +40,56 @@
 
 .top-content{
     display: flex;
+    justify-content: space-evenly;
+    align-items: center;
 }
 
 .top-text{
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
-    padding: 28px;
+    margin-top: 40px;
+    padding: 16px;
+    width: 400px;
+    gap: 16px;
 }
 
-.hero-main{
+#hero-main{
     font-size: 48px;
     color: #F9FAF8;
     font-weight: 900;
+}
+
+#hero-secondary{
+    font-size: 18px;
+    color: #E5E7EB;
+    width: 450px;
+}
+
+#top-image{
+    width: 500px;
+    height: 200px;
+    margin-top: 50px;
+    background-color: rgba(255, 255, 255, 0.266);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+#top-image-text{
+    color: #F9FAF8;
+}
+
+.sign-up{
+    background-color: #3882F6;
+    font-weight: 900;
+    border: #3882F6 solid 2px;
+    border-radius: 12px;
+    padding: 10px 30px;
+    color: white;
+}
+
+.button-wrapper{
+    margin-left: 145px;
 }
